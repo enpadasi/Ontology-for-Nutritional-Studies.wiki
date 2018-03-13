@@ -23,5 +23,5 @@ Requirement for a edit/improvement request:
      - **Proposed label**  
      - **Proposed Super-class** (to be identified among classes _already_ inserted in ONS)
      - **Proposed Sub-class**
-     - **Proposed textual definition** (i.e. ONS_0000079)
+     - **Proposed textual definition** (i.e. the formal and technical english description that should be associated to the term).
      - **Proposed relations with other classes** (propose in the form of triplet, preferably using properties already inserted in ONS)
