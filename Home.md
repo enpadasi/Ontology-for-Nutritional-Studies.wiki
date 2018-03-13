@@ -8,9 +8,10 @@ When dealing with an ontology, and ONS is one of a kind, the following common ta
  
 * [TASK 1.](https://github.com/enpadasi/Ontology-for-Nutritional-Studies/wiki/TASK-1.-Browse-and-lookup-ONS-concepts-online) Browse and lookup ONS concepts online
 
-* [TASK 2.](https://github.com/enpadasi/Ontology-for-Nutritional-Studies/wiki/TASK-2.-Visualize-Browse-ONS-and-making-changes-edits-locally) Visualize/Browse ONS and making changes/edits locally
-  * Basic Protègè usage and installation
+* [TASK 2.](https://github.com/enpadasi/Ontology-for-Nutritional-Studies/wiki/TASK-2.-Browsing-and-making-changes-to-ONS-locally) Browsing and making changes to ONS locally
   * Download and browse ONS on you PC
+  * Basic Protègè usage and installation
+
   
 * [TASK 3.](https://github.com/enpadasi/Ontology-for-Nutritional-Studies/wiki/TASK-3.-Contribute-to-ONS) Contribute to ONS
   * Propose a change via issue tracker (preferred method)
