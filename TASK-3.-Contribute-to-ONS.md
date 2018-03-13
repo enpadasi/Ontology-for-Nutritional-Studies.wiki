@@ -2,11 +2,11 @@ We encourage users to contribute to the ONS on every aspects of the ontology.
 
 ## Contributing with issue tracker
 
-The Github repository issue tracker is the preferred way of contribution to ONS. We prefer this system, instead of e-mail communication or other form, as, from one end, the Github issue tracker system guarantee the traceability of edit and proposal, while from the other end, it allow for discussion among users and developer/maintainer on the proposed editing.
+The Github repository issue tracker is the preferred way of contribution to ONS. In fact, the Github issue tracker system makes all edit proposals traceable, and allows for open discussion among users and developers/maintainers on the proposed edit.
 
 To contribute, the user firstly need to possess a Github account (which can be created [here](https://github.com/join?source=header-home)) and log in.
 
-Requirement for a request:
+Requirement for a edit/improvement request:
 
 1. Use tags in the title indicating the type of issue you are posting. Allowed tags (subjected to change) are:
    - [Existing term modification] to propose modification in an existing term/class. Every part of the term can be modified: definition, label, super-classes, relations 
