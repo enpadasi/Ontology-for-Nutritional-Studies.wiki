@@ -6,7 +6,7 @@ Here you will find useful information and training to start using, downloading, 
 # TASKS
 When dealing with an ontology, and ONS is one of a kind, the following common tasks will get you started.
  
-* [TASK 1.](https://github.com/enpadasi/Ontology-for-Nutritional-Studies/wiki/TASK-1.-Visualize-Browse-ONS-online) Visualize/Browse ONS online
+* [TASK 1.](https://github.com/enpadasi/Ontology-for-Nutritional-Studies/wiki/TASK-1.-Browse-and-lookup-ONS-concepts-online) Browse and lookup ONS concepts online
 
 * [TASK 2.](https://github.com/enpadasi/Ontology-for-Nutritional-Studies/wiki/TASK-2.-Visualize-Browse-ONS-and-making-changes-edits-locally) Visualize/Browse ONS and making changes/edits locally
   * Basic Protègè usage and installation
