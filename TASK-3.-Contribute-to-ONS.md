@@ -12,7 +12,7 @@ Requirement for a edit/improvement request:
    - [Existing term modification] to propose modification in an existing term/class. Every part of the term can be modified: definition, label, super-classes, relations 
    - [New term request] to propose addition of a missing term/class.
 
-2. Detail the requests following these template, containing the minimum information necessary for a change:
+2. Detail the requests following these templates, containing the minimum information necessary for a change:
    - _**[Existing term modification]**_
      - **Class label** (i.e. Food)  
      - **Class prefixed name** (i.e. ONS_0000079)
