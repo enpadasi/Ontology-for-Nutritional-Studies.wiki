@@ -1,6 +1,6 @@
 Welcome to The Ontology for Nutritional Studies (ONS) wiki pages!
 
-In this wiki we will provide the users information and training useful to download, browse, and contribute to the ONS ontology. Most of the guide we are reporting or linking are not original material, and credits goes to the original developers.  
+Here you will find useful information and training to start using, downloading, browsing and even contributing to expanding the ONS ontology. Most of the documentation is extracted summarised and put together from other sources, whom shall go the credits.
 
 ***
 # TASKS
