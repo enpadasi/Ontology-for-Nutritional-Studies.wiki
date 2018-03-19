@@ -12,6 +12,14 @@ In ontological [jargon](https://protege.stanford.edu/publications/ontology_devel
 * **Roles** are **properties** of a concept, or its instances, describing various features and attributes of the concept, for example the taste or the winery producer.
 * **Role restrictions** are used to describe limitations of the concept properties
 
+BFO specifics:
+- entity
+- continuant
+- occurrent
+- generically dependent occurrent
+- specifically dependent occurrent
+- independent continuant
+- process
 
 ***
 ## TASKS
