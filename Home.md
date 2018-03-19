@@ -8,7 +8,8 @@ An ontology is defined as a formal representation of the knowledge in a certain 
 In ontological [jargon](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html):
 * **Classes** are the concepts in a domain of discourse
 * **Subclasses** of a class represent concepts that are more specific than the superclass. For example, we can divide the class of all wines into red, white, and rosé wines.
-* **Roles** are **properties** of each concept describing various features and attributes of the concept
+* **Instances** of a class represent specific objects of that class, for example **Amarone** is an Italian wine.
+* **Roles** are **properties** of a concept, or its instances, describing various features and attributes of the concept, for example the taste or the winery producer.
 * **Role restrictions** are used to describe limitations of the concept properties
 
 
