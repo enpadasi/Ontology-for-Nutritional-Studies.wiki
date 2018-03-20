@@ -20,9 +20,9 @@ BFO organisation of knowledge entities:
       - independent continuant - never depends on any other entity
       - generically dependent occurrent - i.e. it depends on one or more other entities.
       - specifically dependent occurrent - meaning it has a dependance, at a certain time, on some other specific independent entity.
-   - occurrent
-      - process
-      - temporal region
+   - occurrent - is the philosophical running, or happening, of a process and that, at any real point in time, can be observed only for the part of the whole process happening at that time.
+      - process - an occurrent that has temporal proper parts and for some time t, it depends on some material entity at t.
+
 
 ***
 ## TASKS
