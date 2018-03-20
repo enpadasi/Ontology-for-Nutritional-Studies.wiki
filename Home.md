@@ -16,11 +16,11 @@ For the purposes of organising the concepts in biomedical and scientific domain 
 
 BFO organisation of knowledge entities:
 - entity - anything that exists or has existed or will exist.
-   - continuant - an entity that persists, endures, or continues to exist through time while maintaining its identity. 
+   - **continuant** - an entity that persists, endures, or continues to exist through time while maintaining its identity. 
       - independent continuant - never depends on any other entity
       - generically dependent occurrent - i.e. it depends on one or more other entities.
       - specifically dependent occurrent - meaning it has a dependance, at a certain time, on some other specific independent entity.
-   - occurrent - is the philosophical running, or happening, of a process and that, at any real point in time, can be observed only for the part of the whole process happening at that time.
+   - **occurrent** - is the philosophical running, or happening, of a process and that, at any real point in time, can be observed only for the part of the whole process happening at that time.
       - process - an occurrent that has temporal proper parts and for some time t, it depends on some material entity at t.
 
 
