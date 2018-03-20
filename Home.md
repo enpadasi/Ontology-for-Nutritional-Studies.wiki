@@ -12,11 +12,10 @@ In ontological [jargon](https://protege.stanford.edu/publications/ontology_devel
 * **Roles** are **properties** of a concept, or its instances, describing various features and attributes of the concept, for example the taste or the winery producer.
 * **Role restrictions** are used to describe limitations of the concept properties
 
-For the purposes of promoting interoperability among biomedical and scientific domain ontologies the Basic Formal Ontology (BFO) comes handy for organising the concepts. Thus it does not contain physical, chemical, biological or other terms which would properly fall within the coverage domains of the special sciences. BFO is used by more than 130 ontology-driven endeavors throughout the world.
-
-The structure of BFO is based on a division of entities into two disjoint categories of **continuant** and **occurrent**, the former comprehending for example objects and spatial regions, the latter comprehending processes conceived as extended through (or as spanning) time. 
+For the purposes of promoting interoperability among biomedical and scientific domain ontologies the Basic Formal Ontology (BFO) comes handy for organising the concepts. It does not contain physical, chemical, biological or other terms which would properly fall within the coverage domains of the special sciences. The structure of BFO is based on a division of entities into two disjoint categories of **continuant** and **occurrent**, the former comprehending for example objects and spatial regions, the latter comprehending processes conceived as extended through (or as spanning) time. 
 
 BFO specifics:
+
 - entity
 - continuant
 - occurrent
