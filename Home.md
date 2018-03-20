@@ -18,8 +18,8 @@ BFO organisation of knowledge entities:
 - entity - anything that exists or has existed or will exist.
    - continuant - an entity that persists, endures, or continues to exist through time while maintaining its identity. 
       - independent continuant - meaning it never depends on any other entity
-      - generically dependent occurrent - 
-      - specifically dependent occurrent
+      - generically dependent occurrent - i.e. it depends on one or more other entities.
+      - specifically dependent occurrent - i.e. it has a dependance, at a certain time, on some other specific independent entity.
    - occurrent
       - process
       - temporal region
