@@ -14,15 +14,15 @@ In ontological [jargon](https://protege.stanford.edu/publications/ontology_devel
 
 For the purposes of promoting interoperability among biomedical and scientific domain ontologies the Basic Formal Ontology (BFO) comes handy for organising the concepts. It does not contain physical, chemical, biological or other terms which would properly fall within the coverage domains of the special sciences. The structure of BFO is based on a division of entities into two disjoint categories of **continuant** and **occurrent**, the former comprehending for example objects and spatial regions, the latter comprehending processes conceived as extended through (or as spanning) time. 
 
-BFO organisation of knowledge:
+BFO organisation of knowledge entities:
 - entity
    - continuant
-   - generically dependent occurrent
-   - specifically dependent occurrent
-   - independent continuant
-- occurrent
-   - process
-   - temporal region
+      - generically dependent occurrent
+      - specifically dependent occurrent
+      - independent continuant
+   - occurrent
+      - process
+      - temporal region
 
 ***
 ## TASKS
