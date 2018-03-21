@@ -7,7 +7,9 @@ An ontology is defined as a formal representation of the knowledge in a certain 
 
 <a href="http://example.com/" target="_blank">example</a>
 
-In ontological <a href="https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html" target="_blank">jargon</a>[jargon](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html):
+In ontological <a href="https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html" target="_blank">jargon</a>
+
+[jargon](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html){:target="_blank"}:
 * **Classes** are the concepts in a domain of discourse
 * **Subclasses** of a class represent concepts that are more specific than the superclass. For example, we can divide the class of all wines into red, white, and rosé wines.
 * **Instances** of a class represent specific objects of that class, for example **Amarone** is an Italian wine.
