@@ -20,7 +20,7 @@ BFO organisation of knowledge entities:
       - independent continuant - never depends on any other entity
       - generically dependent occurrent - i.e. it depends on one or more other entities.
       - specifically dependent occurrent - meaning it has a dependance, at a certain time, on some other specific independent entity.
-   - **occurrent** - is the philosophical running, or happening, of a process and that, at any real point in time, can be observed only for the part of the whole process happening at that time.
+   - **occurrent** - is the philosophical development of a process that at any real point in time, like a snapshot, can be observed only for the part actually happening at that time.
       - process - an occurrent that has a temporal actualisation and, at some point in time, it depends on some material entity.
 
 
