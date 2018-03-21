@@ -5,11 +5,7 @@ Here you will find useful information and training to start using, downloading, 
 ## What is an ontology?
 An ontology is defined as a formal representation of the knowledge in a certain reality (i.e. a certain domain of knowledge), in a way that different people - and, notably, computers - can understand the concepts it contains and learn about the reality that is being represented. Ontologies consist of defined classes of entities, typically structured within a knowledge hierarchy where concepts are connected by standardised semantic relationships (i.e. "is-a", "part-of") formally specifying knowledge relations such as generalisations of specifications of the reality of interest. 
 
-<a href="http://example.com/" target="_blank">example</a>
-
-In ontological <a href="https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html" target="_blank">jargon</a>
-
-[jargon](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html){:target="_blank"}:
+In ontological [jargon](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html):
 * **Classes** are the concepts in a domain of discourse
 * **Subclasses** of a class represent concepts that are more specific than the superclass. For example, we can divide the class of all wines into red, white, and rosé wines.
 * **Instances** of a class represent specific objects of that class, for example **Amarone** is an Italian wine.
