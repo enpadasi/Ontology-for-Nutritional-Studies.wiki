@@ -25,3 +25,5 @@ Requirement for a edit/improvement request:
      - **Proposed Sub-class**
      - **Proposed textual definition** (i.e. the formal and technical english description that should be associated to the term).
      - **Proposed relations with other classes** (propose in the form of triplet, preferably using properties already inserted in ONS)
+
+After posting an issue, the developer will be notified and will process the request. Occasionally, both from the developers and from other users, a discussion about the proposed changes or additions can develop. This process eventually could lead to refine and improve the proposal, or other classes in ONS connected to it. 
