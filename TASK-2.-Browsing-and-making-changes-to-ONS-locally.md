@@ -4,7 +4,7 @@ In this page we will briefly explain how to browse and edit ONS using the softwa
 
 Protégé is one of the most widely used free and open-source ontology editor programs. It is supported by a wide and active community providing abundant sources for information on its usage (i.e. video tutorial, wiki pages, proper courses).
 
-The first starting resource is the Protégé wiki pages ([Link](https://protegewiki.stanford.edu/wiki/Main_Page)) but there are also some video tutorial on Youtube, visually illustrating the basic functionality and usage. 
+The first starting resource is the Protégé wiki pages (["home"](https://protegewiki.stanford.edu/wiki/Main_Page) and ["getting started"](https://protegewiki.stanford.edu/wiki/Protege4GettingStarted))) but there are also some video tutorial on Youtube, visually illustrating the basic functionality and usage. 
 
 _Installation:_ Protégé can be installed locally following information and instruction [here](https://protege.stanford.edu/products.php#desktop-protege)
 
